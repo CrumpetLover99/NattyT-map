@@ -1,0 +1,5 @@
+{
+  "name": "TrustTracker",
+  "description": "A companion app for National Trust members to track visited properties, view an interactive map, and get AI-powered travel insights.",
+  "requestFramePermissions": []
+}
